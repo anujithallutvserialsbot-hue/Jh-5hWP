@@ -1,0 +1,10 @@
+pyrogram
+tgcrypto
+pymongo
+yt-dlp
+python-dotenv
+ffmpeg-python
+motor
+hachoir
+PyYAML
+Telethon

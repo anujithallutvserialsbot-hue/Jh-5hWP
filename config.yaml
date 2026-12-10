@@ -1,0 +1,33 @@
+telegram:
+  api_id: "29340327"
+  api_hash: "d963ddbf88030085b72cb3250195a12b"
+  bot_token: "8976949287:AAEBcTj6Ene73l0mtc9MvLv9vcGMrdBkP28"
+
+download:
+  output_dir: "./downloads"
+  max_file_size_mb: 2000
+  default_quality: "best"
+  cleanup_after_upload: true
+  dump_channel_id: null  # Set your private dump channel ID (e.g. -1005985414154)
+  proxy: ""
+  cookiefile: "cookies.txt"  # Generic fallback; platform files are auto-detected first
+  cookies_dir: "."  # Folder containing youtube_cookies.txt, Vimeo_cookies.txt, dailymotion_cookies.txt
+
+bot:
+  owner_id: 0  # Replace 0 with your Telegram numeric user ID
+  required_channels:
+    - "@Shitijbrobots"
+    - "@ShitijRips"
+  free_daily_tasks: 2
+  admin_ids:
+    - 6403142441
+  max_concurrent_downloads: 3
+  allowed_domains:
+    - "jiohotstar.com"
+    - "hotstar.com"
+    - "www.jiohotstar.com"
+    - "www.hotstar.com"
+
+logging:
+  level: "INFO"
+  file: "bot.log"
